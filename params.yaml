@@ -1,0 +1,33 @@
+time_for_room_minutes:
+  normal: 25
+  VIP: 45
+
+buffers_min:
+  setup: 3           # Car with EPI's preparation
+  inspection: 5       # Inspection
+
+changing_minutes:
+  change_floor: 6
+  same_floor_next_room: 2
+  same_floor_far_room: 4
+
+baseline:
+  wasting_time: 0.20   # waste of time (20%)
+
+costs:
+  hour_cost: 12.0
+  extra_hour_multiplier: 1.5
+
+shifts:
+  minimal_pause: 30
+  pause_for_extra_hour: 30
+
+priority:
+  vip_multiplier: 2.0
+
+ready_check_in:
+  default: "16:00"
+  vip: "12:00"
+
+performance:
+  base_velocity: 1.0

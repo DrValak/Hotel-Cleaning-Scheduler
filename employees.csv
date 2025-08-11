@@ -1,0 +1,7 @@
+id,nome,turno_inicio,turno_fim,max_horas_turno,permite_horas_extra,custo_hora,custo_hora_extra,skills,andares_cobertos,velocidade_relativa
+1,Ana Silva,08:00,16:00,8,true,12.00,18.00,"Normal,VIP","1-4",0.95
+2,João Santos,09:00,17:00,8,false,12.50,0.00,"Normal","5-7",1.00
+3,Maria Costa,10:00,18:00,8,true,13.00,19.50,"Normal,VIP","2-6",1.05
+4,Pedro Lima,14:00,22:00,8,true,12.00,18.00,"Normal","1-7",1.00
+5,Sofia Rocha,07:00,15:00,8,false,14.00,0.00,"VIP","1-7",0.90
+6,Paulo Alves,09:00,17:00,8,true,12.50,19.00,"Normal,VIP","4-7","1.00"

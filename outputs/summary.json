@@ -1,0 +1,9 @@
+{
+  "rooms_file": "/Users/fabiomachado/Desktop/Python/HHS/rooms.csv",
+  "staff_file": "/Users/fabiomachado/Desktop/Python/HHS/employees.csv",
+  "n_rooms": 70,
+  "n_staff": 6,
+  "total_baseline_cost": 470.4169729880256,
+  "total_optimized_cost": 469.1999094959621,
+  "savings_estimated": 1.2170634920634598
+}
